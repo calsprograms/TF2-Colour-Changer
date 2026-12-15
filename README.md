@@ -7,8 +7,6 @@ strings stored in `bin\x64_retail\Client.dll`.
 Simple to use: pick colours, click **Apply to game**, restart Titanfall 2. The app
 creates a backup before it writes anything, and can restore it later.
 
-![Visor Colour Changer](assets/logo.png)
-
 <img width="1171" height="805" alt="Screenshot of the application's user interface" src="https://github.com/user-attachments/assets/0dfbffa3-d19b-44cd-9c0c-c825928006f3" />
 
 

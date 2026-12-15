@@ -28,6 +28,10 @@ from PIL import Image, ImageTk
 import core
 from theme import (
     ACCENT,
+    ACCENT_DISABLED,
+    ACCENT_DISABLED_TEXT,
+    ACCENT_HOVER,
+    ACCENT_TEXT,
     AMBER,
     BG,
     BORDER,
@@ -577,7 +581,11 @@ class App(ctk.CTk):
             and not self._game_running
         )
         state = "normal" if can_apply else "disabled"
-        self.apply_btn.configure(state=state)
+        self.apply_btn.configure(
+            state=state,
+            fg_color=ACCENT if can_apply else ACCENT_DISABLED,
+            hover_color=ACCENT_HOVER if can_apply else ACCENT_DISABLED,
+        )
         self.revert_btn.configure(
             state="normal" if dirty and not self._busy else "disabled")
 
